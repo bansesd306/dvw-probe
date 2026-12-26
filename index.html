@@ -19,7 +19,7 @@
   document.documentElement.classList.toggle('app-voll', window.DVW_APP.voll);
 })();
 </script>
-<meta name="fassung" content="f078974f12">
+<meta name="fassung" content="935ae14015">
 <meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
@@ -17063,7 +17063,7 @@ const Rahmen = (() => {
     }
     const vp = verpasstLauf;
     if (vp && pv) {
-      plan(() => { pv.style.display = ''; pv.classList.add('da'); }, u); const sp = [...pv.querySelectorAll('.vk, .vp')];
+      plan(() => { pv.style.display = ''; void pv.offsetWidth; pv.classList.add('da'); }, u); const sp = [...pv.querySelectorAll('.vk, .vp')];
       sp.forEach(x => { plan(() => x.classList.add('da'), u); u += z(1500); });
       if (vp.lynn) { u += z(2600); plan(() => pv.insertAdjacentHTML('beforeend', '<span class="vl">… und <b>' + vp.tx('lynn') + '</b>.</span>'), u); plan(() => { const l = pv.querySelector('.vl'); if (l) l.classList.add('da'); }, u + 60); u += z(3000); }
       u += z(600);
@@ -20108,7 +20108,7 @@ html:has(#zimmer.an:not(.weg):not(.ende-an)) #appfassung{opacity:.75}
 //  deshalb vergleicht sie beim Zurückkommen ihre Nummer mit fassung.json. Neu geladen wird nur im Menü, nie mitten in einer Szene.
 // =====================================================================
 (() => {
-  const APP = window.DVW_APP, NUMMER = 'f078974f12', ZEIT = '26.12., 13:23 Uhr', $ = i => document.getElementById(i);
+  const APP = window.DVW_APP, NUMMER = '935ae14015', ZEIT = '26.12., 14:02 Uhr', $ = i => document.getElementById(i);
   const stand = document.createElement('div'); stand.id = 'appfassung'; stand.dataset.n = NUMMER; stand.textContent = 'Fassung ' + ZEIT; document.body.appendChild(stand);
   const hinweis = document.createElement('div'); hinweis.id = 'appneu'; hinweis.setAttribute('role', 'status'); document.body.appendChild(hinweis);
 
